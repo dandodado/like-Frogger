@@ -14,5 +14,7 @@ function draw() {
   emitter.run();
    let gravity = createVector(0, 0.1);
   emitter.applyForce(gravity);
+  emitter.applyForceObject(repeller);
+  repeller.update();
 
 }

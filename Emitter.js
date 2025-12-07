@@ -15,6 +15,12 @@ class Emitter {
       particle.applyForce(force);
     }
   }
+  applyForceObject(fObj) {
+     for (let particle of this.particles) {
+      let force = fObj.getForce(particle);
+      particle.applyForce(force);
+    }     
+  }
 
 
   run() {

@@ -15,7 +15,18 @@ applyForce(force) {
   let f = force;;
   this.acceleration.add(f);
 }
+getForce(m) {
+   let force = p5.Vector.sub(this.position, m.position);
+  let distance = force.mag();
 
+  let minDist = 80;   
+
+  if (distance < minDist) {
+    let strength = this.mass / (distance * distance)*1.3;
+  force.mult(-strength);
+    return force;
+  }
+}
 show() {
     ellipseMode(CENTER);
     strokeWeight(4);
