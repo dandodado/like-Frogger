@@ -2,7 +2,7 @@ let repeller;
 let emitter;
 function setup() {
 
-  createCanvas(400, 400);
+  createCanvas(800, 800);
   repeller = new Repeller(width / 2, height / 2);
   emitter = new Emitter(width / 2, 60);
 }

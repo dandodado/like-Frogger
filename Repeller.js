@@ -27,6 +27,18 @@ getForce(m) {
     return force;
   }
 }
+getForce2(m) {
+   let force = p5.Vector.sub(this.position, m.position);
+  let distance = force.mag();
+
+  let minDist = 100;   
+
+  if (distance < minDist) {
+    let strength = this.mass / (distance * distance)*0.005;
+  force.mult(strength);
+    return force;
+  }
+  }
 show() {
     ellipseMode(CENTER);
     strokeWeight(4);
