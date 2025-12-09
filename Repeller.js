@@ -1,6 +1,6 @@
 class Repeller {
- constructor() {
-    this.position = createVector(width /2, height / 2);
+ constructor(x, y) {
+    this.position = createVector(x , y);
     this.velocity = createVector(0, 0);
     this.acceleration = createVector(0, 0);
     this.mass = 20;
@@ -34,7 +34,7 @@ getForce2(m) {
   let minDist = 100;   
 
   if (distance < minDist) {
-    let strength = this.mass / (distance * distance)*0.005;
+    let strength = this.mass / (distance * distance)*0.02;
   force.mult(strength);
     return force;
   }
